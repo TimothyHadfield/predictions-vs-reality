@@ -46,6 +46,8 @@ function initTheme() {
     // repaint color-dependent sections
     renderBiasChart();
     paintSectorColors();
+    const gameCard = $('.game-card'), q = gameState.order[gameState.idx];
+    if (gameCard && q) gameCard.style.setProperty('--card-accent', sectorColor(q.sector));
   });
 }
 
@@ -81,7 +83,11 @@ function renderEras() {
     const node = el('li', 'era-node');
     node.setAttribute('role', 'tab');
     node.innerHTML = `<div class="era-period">${era.period}</div><div class="era-name">${era.title}</div>`;
+    node.tabIndex = 0;
     node.addEventListener('click', () => selectEra(i));
+    node.addEventListener('keydown', e => {
+      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); selectEra(i); }
+    });
     node.addEventListener('mouseenter', () => selectEra(i));
     rail.append(node);
   });

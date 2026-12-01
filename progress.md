@@ -32,6 +32,8 @@ None.
   (the essay's own article no longer exists); link label changed to match the other entries.
 - 2026-10-16: bias-chart numbers that don't fit inside their bar sit just past the bar's end in
   the body-text colour, instead of white text spilling onto the pale track.
+- 2026-12-01: era tabs work from the keyboard; the game card's accent follows a theme switch. All
+  sections looked at in WebKit at 393 and 1440 px. Essay words untouched.
 
 ## NOT verified
 - The three 403 source links above, in a real browser.

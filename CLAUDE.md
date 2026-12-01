@@ -45,8 +45,8 @@ GitHub Pages serves `main` from the repo root. Push to `main` and it is live in 
 - `interleave()` in `app.js` orders the game without `Math.random` (deterministic order every
   visit). Step 7; any item it skips is appended, so a dataset size divisible by 7 still works.
 - Sector colours are read in JS (`sectorColor`), so a theme flip re-renders the bias chart,
-  filters, cards and forecast cards. The current game card keeps its old accent until the next
-  question.
+  filters, cards, forecast cards and the current game card's accent.
+- Checks: `NODE_PATH=<folder with jsdom>/node_modules node docs/check.js` (era keyboard, theme, game).
 - Bias chart: a bar too short for its number gets class `tiny`, which moves the number just past
   the bar's end (measured at render and again on width change). Don't remove the measuring.
 - `<button>`s don't inherit text colour: every button style needs its own `color:` (the spectrum
